@@ -1,9 +1,8 @@
 #!/bin/bash
 set -e
 
-LILYPOND_VERSION=2.25.26
-CHECKSUM="9168e12f57ef53be719219409fb7c252ddeed177087d0e3720c41e609b598e10"
-
+LILYPOND_VERSION=2.26.0
+CHECKSUM="cd8a097a9f52cb2b9f4e7914774786f203f4fc61fcd299afcbb63c23fa5c6b24"
 echo "Installing LilyPond version: ${LILYPOND_VERSION}"
 lilypond_archive="lilypond-${LILYPOND_VERSION}-linux-x86_64.tar.gz"
 base_url="https://gitlab.com/lilypond/lilypond/-/releases"
